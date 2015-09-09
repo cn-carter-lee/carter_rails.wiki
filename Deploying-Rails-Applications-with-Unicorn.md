@@ -1,4 +1,5 @@
-The Unicorn server [Deploying Rails Applications with Unicorn in Heroku](https://devcenter.heroku.com/articles/rails-unicorn#the-unicorn-server)
+ [Deploying Rails Applications with Unicorn in Heroku](https://devcenter.heroku.com/articles/rails-unicorn#the-unicorn-server)
+# The Unicorn server 
 Unicorn is a Rack HTTP server that uses forked processes to handle multiple incoming requests concurrently.
 Adding Unicorn to your application
 Gemfile
